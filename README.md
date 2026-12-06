@@ -5,12 +5,14 @@ I build **evidence-first AI systems**: workflows that preserve canonical inputs,
 verify mutations, cite supporting sources, and fail closed when evidence is insufficient.
 
 - Paris, France · https://www.guillaumevele.fr
+- **2nd out of 50 teams** at the *Ahead of Time* hackathon by Mistral AI × ClickHouse (Paris, December 2026), with the team project [MissTram](https://github.com/ahead-of-time-2026/misstram-ai)
 - Power-user of the OpenClaw agent stack (not its creator — that is [@steipete](https://github.com/steipete))
 
 ## Built on Mistral
 
 | Project | Scope and current evidence |
 | --- | --- |
+| [**MissTram**](https://github.com/ahead-of-time-2026/misstram-ai) · team project, contributor | **2nd out of 50 teams** at the final of the *Ahead of Time* hackathon by Mistral AI × ClickHouse (Paris, 5 December 2026). Forecasts how crowded every Paris metro and RER station will be, up to two weeks ahead, with Timestral on IDFM ridership data in ClickHouse; Mistral Large 4 agents draft crowd-control actions that a human must approve, traced in Langfuse. Backtest on 11 stations (April–June 2026): WAPE 8.3% against 15.7% for seasonal naive. Built in one day by a team of five. |
 | [**ahead-of-time-demo**](https://github.com/guillaumevele/ahead-of-time-demo) | A forecast-then-prescribe loop: Timestral forecasts from ClickHouse on CPU, Mistral Large proposes one action, and a human approval gate with signed receipts blocks execution. Preregistered backtest on two public series against seasonal-naive baselines. One real agent run is traced to Langfuse and read back through its API. |
 | [**vibe-fim**](https://github.com/guillaumevele/vibe-fim) · [PyPI](https://pypi.org/project/vibe-fim/) | Uses Codestral fill-in-the-middle to constrain generation between caller-supplied anchors, then verifies that the prefix and suffix remain byte-identical. Its parse gate currently covers Python; other languages require their real toolchain. |
 | [**vibe-orchestra**](https://github.com/guillaumevele/vibe-orchestra) · [PyPI](https://pypi.org/project/vibe-orchestra/) | A model-and-specialist router for Mistral Vibe: it classifies a task and routes it to the matching Mistral model, specialist and tool. The routing is hand-written, not learned. |
@@ -44,4 +46,5 @@ product data is used as public evidence.
 
 - Website — https://www.guillaumevele.fr
 - LinkedIn — https://www.linkedin.com/in/guillaumevele
+- MissTram (hackathon, 2nd of 50) — https://github.com/ahead-of-time-2026/misstram-ai
 - Voxtral Q8_0 PR — https://github.com/TrevorS/voxtral-mini-realtime-rs/pull/15
